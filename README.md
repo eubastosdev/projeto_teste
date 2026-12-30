@@ -46,7 +46,7 @@ Se você não tem permissão de escrita neste repositório, faça um **fork** no
    git push -u origin minha-mudanca
    ```
 
-5. Abra um pull request no GitHub, aguarde a revisão e faça o merge.
+5. Abra um pull request no GitHub e aguarde a revisão. Se o repositório for seu, faça o merge; se você usou um fork, quem mantém o projeto faz.
 
 ## Exercício: provoque um conflito
 

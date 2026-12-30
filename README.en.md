@@ -46,7 +46,7 @@ If you do not have write access to this repository, **fork** it on GitHub first 
    git push -u origin my-change
    ```
 
-5. Open a pull request on GitHub, wait for the review and merge it.
+5. Open a pull request on GitHub and wait for the review. If the repository is yours, merge it; if you used a fork, the maintainer will.
 
 ## Exercise: cause a conflict
 
