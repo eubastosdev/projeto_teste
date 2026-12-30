@@ -1,44 +1,60 @@
-# PROJETO TESTE PARA TREINAMENTO DE `GITHUB`
+**Português** · [English](README.en.md)
 
-## Resumo
+# Projeto de treino em Git e GitHub
 
-Este projeto tem como objetivo proporcionar um ambiente
-prático de aprendizado e treinamento em Git e GitHub,
-permitindo que desenvolvedores iniciantes compreendam
-os principais conceitos de versionamento de código,
-colaboração e gerenciamento de projetos.
+Repositório para praticar Git e GitHub em um ambiente seguro, onde errar faz parte. Não há aplicação aqui: o objetivo é treinar o fluxo de trabalho usado em equipes de desenvolvimento.
 
-## Objetivos
+## O que praticar
 
-- Compreender o funcionamento do Git e GitHub.
-- Clonar e configurar repositórios.
-- Criar e gerenciar branches.
-- Realizar commits e seguir boas práticas de versionamento.
-- Trabalhar com Pull Requests.
-- Resolver conflitos de merge.
-- Realizar Code Reviews.
-- Gerenciar Issues e Projects.
-- Simular um ambiente de desenvolvimento colaborativo.
+- Clonar e configurar um repositório
+- Criar branches e fazer commits claros
+- Abrir e revisar pull requests
+- Resolver conflitos de merge
+- Organizar o trabalho com Issues e Projects
 
-## Pré-requisitos
+## Antes de começar
 
-- Git instalado.
-- Conta ativa no GitHub.
-- Editor de código (preferencialmente VS Code).
-- Conhecimentos básicos de programação.
+Você precisa do [Git](https://git-scm.com/downloads) instalado, de uma conta no GitHub e de um editor de código, como o VS Code.
 
-## Fluxo de contribuição
+## Fluxo de trabalho
 
-1. Clone o repositório.
-2. Crie uma nova branch.
-3. Realize as alterações necessárias.
-4. Registre suas alterações através de commits.
-5. Envie sua branch ao repositório remoto.
-6. Abra um Pull Request.
-7. Aguarde a revisão e aprovação das alterações.
+1. Clone o repositório:
 
-## Finalidade
+   ```bash
+   git clone https://github.com/eubastosdev/projeto_teste.git
+   cd projeto_teste
+   ```
 
-Este repositório possui finalidade exclusivamente
-educacional, simulando práticas e processos utilizados
-em equipes profissionais de desenvolvimento de software.
+2. Crie uma branch para a sua mudança:
+
+   ```bash
+   git switch -c minha-mudanca
+   ```
+
+3. Edite os arquivos e registre a alteração:
+
+   ```bash
+   git add .
+   git commit -m "Descreve o que mudou"
+   ```
+
+4. Envie a branch:
+
+   ```bash
+   git push -u origin minha-mudanca
+   ```
+
+5. Abra um pull request no GitHub, aguarde a revisão e faça o merge.
+
+Se você não tem permissão de escrita neste repositório, faça um **fork** antes e clone a sua cópia.
+
+## Exercício: provoque um conflito
+
+1. Crie duas branches a partir da `main`.
+2. Altere a mesma linha deste README em cada uma, com textos diferentes.
+3. Faça o merge da primeira na `main`.
+4. Tente o merge da segunda, resolva o conflito e finalize o commit.
+
+## Autor
+
+**Luiz** · [GitHub](https://github.com/eubastosdev) · [LinkedIn](https://www.linkedin.com/in/luiz-pereira-3803a4335)
