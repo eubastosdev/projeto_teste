@@ -18,6 +18,8 @@ Você precisa do [Git](https://git-scm.com/downloads) instalado, de uma conta no
 
 ## Fluxo de trabalho
 
+Se você não tem permissão de escrita neste repositório, faça um **fork** no GitHub primeiro e, no passo 1, troque `eubastosdev` pelo seu usuário.
+
 1. Clone o repositório:
 
    ```bash
@@ -45,8 +47,6 @@ Você precisa do [Git](https://git-scm.com/downloads) instalado, de uma conta no
    ```
 
 5. Abra um pull request no GitHub, aguarde a revisão e faça o merge.
-
-Se você não tem permissão de escrita neste repositório, faça um **fork** antes e clone a sua cópia.
 
 ## Exercício: provoque um conflito
 

@@ -18,6 +18,8 @@ You need [Git](https://git-scm.com/downloads) installed, a GitHub account and a 
 
 ## Workflow
 
+If you do not have write access to this repository, **fork** it on GitHub first and, in step 1, replace `eubastosdev` with your username.
+
 1. Clone the repository:
 
    ```bash
@@ -45,8 +47,6 @@ You need [Git](https://git-scm.com/downloads) installed, a GitHub account and a 
    ```
 
 5. Open a pull request on GitHub, wait for the review and merge it.
-
-If you do not have write access to this repository, **fork** it first and clone your copy.
 
 ## Exercise: cause a conflict
 
